@@ -23,3 +23,7 @@ SignalRGB's bundled Sinowealth plugin claims the same USB ID, but its K617 entry
 Each frame is one 382-byte feature report: `08 0a 7a 01`, then 96 RGB triplets, then padding. Saved lighting settings read back unchanged after 60 test frames, so frames do not appear to be written to flash.
 
 The packet format and LED positions come from [fizzctl](https://github.com/ayoubdya/fizzctl). The LED positions were checked against the keymap read from the keyboard.
+
+## License
+
+Copyright 2026 sirruserror. Licensed under the [Apache License 2.0](LICENSE).
